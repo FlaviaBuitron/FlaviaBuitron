@@ -1,4 +1,16 @@
-# Hola, soy Flavia 👋
+# Hola, soy Flavia Buitrón 👋
+
+## Herramientas
+
+<p>
+  <img src="assets/docker.svg" width="60" height="60" alt="Docker" title="Docker">
+  <img src="assets/rag.svg" width="60" height="60" alt="RAG" title="RAG">
+  <img src="assets/agentes.svg" width="60" height="60" alt="Agentes de IA" title="Agentes de IA">
+  <img src="assets/ml.svg" width="60" height="60" alt="Machine learning" title="Machine learning">
+  <img src="assets/python.svg" width="60" height="60" alt="Python" title="Python">
+  <img src="assets/sql.svg" width="60" height="60" alt="SQL (PostgreSQL)" title="SQL (PostgreSQL)">
+  <img src="assets/nosql.svg" width="60" height="60" alt="NoSQL (MongoDB)" title="NoSQL (MongoDB)">
+</p>
 
 Estudiante de Ingeniería y Sistemas de Datos (ETSIT, Universidad Politécnica de Madrid). Busco oportunidades de prácticas y empleo.
 
@@ -15,6 +27,6 @@ Estudiante de Ingeniería y Sistemas de Datos (ETSIT, Universidad Politécnica d
 - [**Python**](https://github.com/FlaviaBuitron/python-ejercicios): programación orientada a objetos, persistencia, limpieza de datos, señales y desarrollo web.
 - [**Sistemas embebidos en C++**](https://github.com/FlaviaBuitron/sistemas-embebidos-cpp): sensores, máquinas de estados y FreeRTOS sobre STM32.
 
-## Tecnologías
+## También he trabajado con
 
-Python · pandas · scikit-learn · NumPy · SciPy · Flask · MongoDB · PostgreSQL · C++ · Arduino · STM32 · FreeRTOS
+pandas · scikit-learn · NumPy · SciPy · Flask · C++ · Arduino · STM32 · FreeRTOS
